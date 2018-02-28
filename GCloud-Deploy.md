@@ -1,0 +1,1 @@
+gcloud beta functions deploy lakki --stage-bucket local-circuit-181715.appspot.com --trigger-http
